@@ -1,0 +1,934 @@
+# TEKSTİLTESTCİHAZLARI.COM PROJE BAŞLANGIÇ NOTU
+
+tekstiltestcihazlari.com için mevcut eski siteye ait kullanılacak herhangi bir kaynak kod, veri tabanı, belge veya yedek bulunmamaktadır.
+
+Eski site içeriğinin korunması veya eski sistemin taşınması gerekmemektedir.
+
+Bu nedenle proje sıfırdan geliştirilecektir.
+
+## ANA İÇERİK KAYNAKLARI
+
+Yeni sitenin ürün ve firma içerikleri için öncelikli kaynak:
+
+https://pro-ser.com/index.htm
+
+Buradaki ürünler ve içerikler bize aittir.
+
+Profesyonel tasarım ve fonksiyon yaklaşımı için ana referans:
+
+https://www.texlabinstruments.com/
+
+Ancak TexLab sitesi birebir kopyalanmayacaktır.
+
+TexLab yalnızca aşağıdaki konularda referans alınacaktır:
+
+- profesyonel tasarım dili
+- ürün kategorileri yaklaşımı
+- ürün listeleme sistemi
+- ürün detay sayfaları
+- standartlara göre cihaz bulma
+- arama ve filtreleme
+- kurumsal sunum
+- mobil kullanıcı deneyimi
+- teklif alma yaklaşımı
+
+Mevcut admin paneli yaklaşımı için referans:
+
+https://manual.prowhite.com.tr/admin.html
+
+Buradaki admin paneli, giriş ve şifre yenileme yaklaşımı incelenebilir ancak yeni sistem daha kapsamlı ve güvenli geliştirilecektir.
+
+## PROJE YAKLAŞIMI
+
+Yeni tekstiltestcihazlari.com sitesi tamamen sıfırdan oluşturulacaktır.
+
+Yeni sistem:
+
+- yeni veritabanı
+- yeni admin paneli
+- yeni frontend
+- yeni kategori yapısı
+- yeni ürün yapısı
+- yeni SEO altyapısı
+- yeni URL yapısı
+
+ile kurulacaktır.
+
+Eski sistemden veri taşıma yapılmayacaktır.
+
+## SEO
+
+Eski siteye bağlı korunması gereken özel bir URL veya içerik yapısı olmadığı için yeni site için doğrudan temiz ve SEO uyumlu URL mimarisi oluşturulacaktır.
+
+Örnek:
+
+/urunler/
+
+/urunler/kumas-test-cihazlari/
+
+/urun/martindale-asinma-test-cihazi/
+
+/standart/iso-12947/
+
+/blog/martindale-testi-nedir/
+
+Dinamik sitemap.xml oluşturulacaktır.
+
+robots.txt hazırlanacaktır.
+
+Canonical URL kullanılacaktır.
+
+Schema.org yapılandırılmış verileri uygulanacaktır.
+
+## ÜRÜN VERİLERİ
+
+Ürün içeriklerinin temel kaynağı pro-ser.com olacaktır.
+
+Buradan:
+
+- ürün adı
+- ürün kodu
+- ürün açıklaması
+- teknik bilgiler
+- görseller
+- PDF dosyaları
+- test standartları
+
+incelenerek yeni sisteme uygun şekilde aktarılacaktır.
+
+Eski HTML tasarımı veya kod yapısı aktarılmayacaktır.
+
+İçerik temizlenerek yeni veritabanına girilecektir.
+
+## GELİŞTİRME SIRASI
+
+1. pro-ser.com ürünlerinin analizi
+2. TexLab referans tasarım/fonksiyon analizi
+3. kategori ağacının oluşturulması
+4. ürün veri modelinin oluşturulması
+5. test standartları veri modelinin oluşturulması
+6. veritabanı tasarımı
+7. proje klasör mimarisi
+8. admin giriş sistemi
+9. admin dashboard
+10. kategori yönetimi
+11. ürün yönetimi
+12. standart yönetimi
+13. görsel/PDF yönetimi
+14. ana sayfa tasarımı
+15. ürün katalog sayfası
+16. ürün detay sayfası
+17. arama ve filtreleme
+18. standartlara göre cihaz bulma
+19. teklif sistemi
+20. iletişim sistemi
+21. blog/bilgi merkezi
+22. TR/EN altyapısı
+23. SEO
+24. güvenlik
+25. performans optimizasyonu
+26. responsive testler
+27. ürün içeriklerinin sisteme aktarılması
+28. staging testi
+29. production yayını
+
+## ÖNEMLİ
+
+Eski tekstiltestcihazlari.com sisteminin yedeğini alma, eski veritabanını taşıma veya eski dosyaları koruma görevi bulunmamaktadır.
+
+Yeni sistem bağımsız ve sıfırdan geliştirilecektir.
+
+Ancak alan adı daha önce Google tarafından indekslenmişse, canlıya geçmeden önce Search Console veya Google araması üzerinden halen indekslenmiş eski URL bulunup bulunmadığının yalnızca SEO açısından kontrol edilmesi faydalı olabilir.
+
+Bu kontrol veri veya yedek taşıma anlamına gelmez.
+
+-----------------------------------------------------------------------------------------------------------------------------------------------
+
+
+TEKSTİLTESTCİHAZLARI.COM PROFESYONEL WEB SİTESİ PROJE PLANI
+PROJE AMACI
+tekstiltestcihazlari.com için modern, profesyonel, hızlı, mobil uyumlu, SEO odaklı ve yönetim panelli yeni bir web sitesi geliştirilecektir.
+Ana referans:
+https://www.texlabinstruments.com/
+Mevcut bize ait ürün/içerik kaynağı:
+https://pro-ser.com/index.htm
+Mevcut admin paneli yaklaşımı için referans:
+https://manual.prowhite.com.tr/admin.html
+Ancak yeni sistem önceki admin panelinden daha gelişmiş, güvenli ve genişletilebilir olacaktır.
+Hosting:
+Hosting.com.tr Linux Sınırsız Performans+ hosting paketi.
+Tercih edilen teknik yapı:
+•	PHP
+•	MySQL / MariaDB
+•	HTML5
+•	CSS3
+•	JavaScript
+•	AJAX / Fetch API
+•	Apache / LiteSpeed
+•	.htaccess
+•	SMTP / PHPMailer
+WordPress kullanılması zorunlu değildir.
+Tercihen tamamen bize ait özel yönetim paneli ve veritabanı altyapısı geliştirilecektir.
+________________________________________
+
+1. MEVCUT SİSTELERİN ANALİZİ
+Geliştirme başlamadan önce aşağıdaki siteler analiz edilecektir:
+•	tekstiltestcihazlari.com
+•	pro-ser.com
+•	texlabinstruments.com
+•	manual.prowhite.com.tr/admin.html
+Analiz edilecek başlıklar:
+•	mevcut sayfalar
+•	ürün kategorileri
+•	ürünler
+•	ürün kodları
+•	ürün açıklamaları
+•	teknik özellikler
+•	test standartları
+•	ürün görselleri
+•	PDF dosyaları
+•	menü yapısı
+•	mevcut URL adresleri
+•	Google tarafından indekslenmiş olabilecek sayfalar
+Yeni siteye taşınacak içerikler belirlenecektir.
+Eski tasarım veya eski HTML kodları doğrudan taşınmayacak, yalnızca gerekli içerikler alınacaktır.
+________________________________________
+2. GELİŞTİRME ORTAMI
+Yeni site doğrudan canlı sistem üzerinde geliştirilmeyecektir.
+Önerilen yapı:
+LOCAL
+↓
+GITHUB
+↓
+STAGING
+↓
+PRODUCTION
+Örneğin staging alanı:
+dev.tekstiltestcihazlari.com
+veya
+test.tekstiltestcihazlari.com
+Staging sitesi Google tarafından indekslenmeyecektir.
+________________________________________
+3. HOSTING HAZIRLIĞI
+Hosting.com.tr üzerinde:
+•	domain kontrolü
+•	DNS kontrolü
+•	SSL sertifikası
+•	PHP sürümü
+•	MySQL/MariaDB
+•	veritabanı
+•	veritabanı kullanıcısı
+•	FTP hesabı
+•	SMTP hesapları
+•	PHP upload limitleri
+•	PHP memory limit
+•	LiteSpeed
+•	.htaccess desteği
+kontrol edilecektir.
+Gerekirse aşağıdaki e-posta adresleri oluşturulacaktır:
+info@
+satis@
+teklif@
+servis@
+________________________________________
+4. VERİTABANI MİMARİSİ
+Veritabanı baştan ilişkisel ve genişletilebilir olarak tasarlanacaktır.
+Temel tablolar:
+admins
+admin_password_resets
+admin_logs
+categories
+products
+product_categories
+product_images
+product_specs
+product_documents
+standards
+product_standards
+catalogs
+pages
+blog_posts
+blog_categories
+quotes
+contact_messages
+settings
+media
+Gerekirse ek tablolar oluşturulabilir.
+________________________________________
+5. ÜRÜN VERİ MODELİ
+Her ürün için aşağıdaki alanlar desteklenecektir:
+•	ürün ID
+•	ürün kodu
+•	ürün adı
+•	İngilizce ürün adı
+•	kısa açıklama
+•	detaylı açıklama
+•	kullanım amacı
+•	test prensibi
+•	ana görsel
+•	çoklu ürün görselleri
+•	kategori
+•	teknik özellikler
+•	test standartları
+•	aksesuarlar
+•	sarf malzemeleri
+•	video
+•	PDF katalog
+•	PDF kullanım kılavuzu
+•	PDF teknik doküman
+•	SEO başlığı
+•	meta description
+•	URL slug
+•	aktif/pasif
+•	öne çıkan ürün
+•	sıralama
+•	oluşturulma tarihi
+•	güncellenme tarihi
+________________________________________
+6. KATEGORİ SİSTEMİ
+Ürün kategorileri dinamik olacaktır.
+Admin panelinden:
+•	kategori ekleme
+•	kategori değiştirme
+•	kategori silme
+•	kategori sıralama
+•	kategori resmi
+•	kategori açıklaması
+•	SEO başlığı
+•	meta description
+•	URL slug
+•	aktif/pasif
+yönetilebilecektir.
+Alt kategori desteği düşünülmelidir.
+Örneğin:
+Tekstil Test Cihazları
+→ Kumaş Test Cihazları
+→ İplik Test Cihazları
+→ Elyaf Test Cihazları
+________________________________________
+7. TEST STANDARTLARI SİSTEMİ
+Yeni sistemde önemli özelliklerden biri test standartları olacaktır.
+Örneğin:
+ISO 13934-1
+ISO 12947
+ASTM D4966
+AATCC 8
+EN ISO 105
+Standartlar ayrı veritabanı tablosunda tutulacaktır.
+Ürün ile standart arasında many-to-many ilişki kurulacaktır.
+Bir ürün birden fazla standarda bağlı olabilir.
+Bir standart birden fazla ürün tarafından desteklenebilir.
+Örneğin:
+ISO 12947
+sayfasına girildiğinde:
+"Bu standarda uygun cihazlar"
+listelenmelidir.
+________________________________________
+8. ANA SAYFA
+Ana sayfa profesyonel ve kurumsal görünmelidir.
+Ana bölümler:
+Hero
+Başlık
+Açıklama
+Ürünleri İncele
+Teklif Al
+Katalog İndir
+Ürün kategorileri
+Kategori kartları.
+Öne çıkan ürünler
+Admin panelinden seçilecektir.
+Standarta göre cihaz bul
+Kullanıcı:
+ISO 12947
+yazdığında ilgili cihazları görebilecektir.
+Ürün arama
+Arama:
+•	ürün adı
+•	ürün kodu
+•	kategori
+•	standart
+alanlarında çalışacaktır.
+Neden Biz
+Örneğin:
+•	Yerli üretim
+•	Teknik servis
+•	Kalibrasyon
+•	Uluslararası standartlara uygunluk
+•	Uzun yıllara dayanan deneyim
+Sektörler
+•	Tekstil
+•	Deri
+•	Ayakkabı
+•	Otomotiv
+•	Teknik tekstil
+•	Plastik
+•	Ambalaj
+Katalog
+PDF katalog indirme.
+Teklif / iletişim
+Hızlı teklif formu.
+________________________________________
+9. ÜRÜN KATALOĞU
+Profesyonel ürün listeleme sayfası yapılacaktır.
+Örneğin:
+/urunler/
+/urunler/kumas-test-cihazlari/
+Filtreleme seçenekleri:
+•	kategori
+•	standart
+•	ürün adı
+•	ürün kodu
+Sıralama:
+•	alfabetik
+•	ürün kodu
+•	yeni ürünler
+•	öne çıkanlar
+________________________________________
+10. ÜRÜN DETAY SAYFASI
+Her ürünün bağımsız sayfası olacaktır.
+Örneğin:
+/urun/martindale-asinma-test-cihazi/
+Sayfada:
+•	ürün adı
+•	ürün kodu
+•	büyük ürün görseli
+•	ürün galeri sistemi
+•	kısa açıklama
+•	detaylı açıklama
+•	teknik özellikler
+•	standartlar
+•	aksesuarlar
+•	PDF
+•	video
+•	ilgili ürünler
+yer alacaktır.
+Butonlar:
+TEKLİF AL
+WHATSAPP
+PDF İNDİR
+TEKNİK BİLGİ AL
+________________________________________
+11. ARAMA MOTORU
+Site içinde gelişmiş arama sistemi olacaktır.
+Arama aşağıdaki alanları tarayacaktır:
+•	ürün adı
+•	ürün kodu
+•	ürün açıklaması
+•	kategori
+•	test standardı
+Mümkünse AJAX / Fetch kullanılacaktır.
+Örneğin:
+13934
+aramasında ISO 13934 ile bağlantılı cihazlar gösterilecektir.
+________________________________________
+12. TEKLİF SİSTEMİ
+Her ürün sayfasında Teklif Al butonu bulunacaktır.
+Teklif formunda:
+•	Ad Soyad
+•	Firma
+•	Telefon
+•	E-posta
+•	Ülke
+•	Şehir
+•	Ürün
+•	Adet
+•	Mesaj
+bulunacaktır.
+Teklif gönderildiğinde:
+1.	veritabanına kaydedilecek
+2.	ilgili e-posta adresine gönderilecek
+3.	admin panelinde görüntülenecek
+Teklif durumları:
+Yeni
+Görüşülüyor
+Teklif Verildi
+Tamamlandı
+İptal
+________________________________________
+13. WHATSAPP ENTEGRASYONU
+Ürün sayfasındaki WhatsApp butonu otomatik mesaj oluşturacaktır.
+Örneğin:
+Merhaba, TL-120 Martindale Aşınma Test Cihazı hakkında bilgi ve fiyat almak istiyorum.
+Ürün adı ve ürün kodu otomatik oluşturulacaktır.
+________________________________________
+14. ADMIN PANELİ
+Admin panel adresi:
+/admin/
+olabilir.
+Dashboard üzerinde:
+•	toplam ürün
+•	toplam kategori
+•	toplam standart
+•	toplam teklif
+•	yeni teklifler
+•	iletişim mesajları
+•	son eklenen ürünler
+görüntülenecektir.
+________________________________________
+15. ADMIN ÜRÜN YÖNETİMİ
+Admin:
+•	ürün ekle
+•	ürün değiştir
+•	ürün sil
+•	ürünü kopyala
+•	ürünü aktif/pasif yap
+•	kategori ata
+•	standart ata
+•	teknik özellik ekle
+•	görsel ekle
+•	PDF ekle
+•	video ekle
+•	SEO ayarlarını değiştir
+işlemlerini yapabilecektir.
+________________________________________
+16. MEDYA YÖNETİMİ
+Desteklenecek dosyalar:
+JPG
+PNG
+WebP
+PDF
+Klasör yapısı örneği:
+/uploads/products/
+/uploads/categories/
+/uploads/catalogs/
+/uploads/manuals/
+Görseller mümkünse otomatik optimize edilecektir.
+WebP kullanılması tercih edilecektir.
+________________________________________
+17. ADMİN GİRİŞ GÜVENLİĞİ
+Şifreler kesinlikle düz metin tutulmayacaktır.
+PHP:
+password_hash()
+password_verify()
+kullanılacaktır.
+Güvenlik:
+•	CSRF token
+•	prepared statement
+•	SQL injection koruması
+•	XSS koruması
+•	session güvenliği
+•	session fixation koruması
+•	login rate limit
+•	brute-force engelleme
+•	güvenli cookie ayarları
+uygulanacaktır.
+________________________________________
+18. ŞİFREMİ UNUTTUM
+SMTP üzerinden şifre sıfırlama e-postası gönderilecektir.
+Şifre sıfırlama linkinde:
+tek kullanımlık
+süreli
+güvenli token
+kullanılacaktır.
+Token örneğin:
+30 dakika
+geçerli olacaktır.
+Veritabanında token düz metin tutulmayacaktır.
+________________________________________
+19. ADMIN ROLLERİ
+Sistem gelecekte birden fazla kullanıcıyı destekleyebilecek şekilde hazırlanacaktır.
+Örneğin:
+Super Admin
+Admin
+Editör
+Rollere göre yetkilendirme yapılabilecek mimari kurulacaktır.
+________________________________________
+20. ADMIN İŞLEM LOGLARI
+Önemli işlemler kaydedilecektir.
+Örneğin:
+Admin giriş yaptı
+Ürün ekledi
+Ürün değiştirdi
+Ürün sildi
+Kategori değiştirdi
+Şifre değiştirdi
+Kayıtlar:
+kullanıcı
+işlem
+tarih/saat
+IP
+bilgilerini içerebilir.
+________________________________________
+21. KURUMSAL SAYFALAR
+Admin panelinden yönetilebilir:
+Hakkımızda
+Vizyon / Misyon
+Üretim
+Teknik Servis
+Kalibrasyon
+Kalite
+İletişim
+KVKK
+Gizlilik Politikası
+Çerez Politikası
+________________________________________
+22. BLOG / BİLGİ MERKEZİ
+SEO açısından blog sistemi oluşturulacaktır.
+Örneğin:
+Martindale testi nedir?
+ISO 12947 nedir?
+Kumaş mukavemet testi nasıl yapılır?
+Krokmetre testi nedir?
+Admin panelinden blog eklenebilecektir.
+________________________________________
+23. TÜRKÇE / İNGİLİZCE
+Sistem başlangıçta Türkçe hazırlanabilir.
+Ancak altyapı İngilizce desteğine hazır olmalıdır.
+Ürünlerin:
+Türkçe adı
+İngilizce adı
+Türkçe açıklaması
+İngilizce açıklaması
+ayrı tutulmalıdır.
+________________________________________
+24. SEO
+Her sayfa için:
+<title>
+meta description
+canonical
+OpenGraph
+oluşturulacaktır.
+Schema.org kullanılacaktır.
+Örneğin:
+Product
+Organization
+BreadcrumbList
+WebSite
+Article
+________________________________________
+25. SEO URL
+Şu tip adreslerden kaçınılacaktır:
+product.php?id=48
+Bunun yerine:
+/urun/martindale-asinma-test-cihazi/
+/kategori/kumas-test-cihazlari/
+/standart/iso-12947/
+kullanılacaktır.
+________________________________________
+26. ESKİ URL'LERİN KORUNMASI
+Mevcut tekstiltestcihazlari.com adresleri analiz edilecektir.
+Google tarafından indekslenmiş URL'ler tespit edilecektir.
+Yeni sistem yayınlandığında eski adreslerden yeni adreslere:
+301 Redirect
+uygulanacaktır.
+SEO kaybı minimuma indirilecektir.
+________________________________________
+27. SITEMAP
+Dinamik sitemap.xml üretilecektir.
+Yeni ürün eklendiğinde sitemap otomatik güncellenecektir.
+İçerikler:
+•	ürünler
+•	kategoriler
+•	standartlar
+•	blog
+•	sayfalar
+________________________________________
+28. ROBOTS.TXT
+robots.txt hazırlanacaktır.
+Özellikle:
+/admin/
+/config/
+/storage/
+gibi alanların indekslenmesi engellenecektir.
+________________________________________
+29. BREADCRUMB
+Ürün sayfalarında:
+Ana Sayfa
+
+Ürünler
+
+Kumaş Test Cihazları
+
+Martindale Aşınma Test Cihazı
+şeklinde breadcrumb bulunacaktır.
+________________________________________
+30. İLETİŞİM
+İletişim sayfasında:
+Adres
+Telefon
+E-posta
+WhatsApp
+Google Maps
+Çalışma saatleri
+bulunacaktır.
+İletişim formundan gelen mesajlar:
+veritabanına
+ve
+admin paneline
+kaydedilecektir.
+________________________________________
+31. SMTP
+PHP mail() yerine mümkünse SMTP kullanılacaktır.
+PHPMailer kullanılabilir.
+SMTP kullanıcı adı ve şifreleri Git repository içine yazılmayacaktır.
+________________________________________
+32. SPAM KORUMASI
+Formlarda:
+CSRF
+Honeypot
+Rate limiting
+kullanılacaktır.
+Gerekirse:
+Cloudflare Turnstile
+veya
+Google reCAPTCHA
+eklenebilir.
+________________________________________
+33. RESPONSIVE TASARIM
+Site:
+Desktop
+Laptop
+Tablet
+iPad
+Android
+iPhone
+üzerinde düzgün çalışmalıdır.
+Mobile-first yaklaşım düşünülebilir.
+________________________________________
+34. TASARIM
+Referans:
+TexLab Instruments
+Ancak birebir kopyalama yapılmayacaktır.
+Tasarım:
+modern
+kurumsal
+endüstriyel
+premium
+sade
+güven veren
+olmalıdır.
+Cihaz görselleri ön planda olacaktır.
+________________________________________
+35. PERFORMANS
+Dikkat edilecekler:
+WebP
+lazy loading
+responsive images
+CSS optimizasyonu
+JavaScript optimizasyonu
+browser cache
+GZIP/Brotli
+LiteSpeed cache
+Core Web Vitals
+________________________________________
+36. YEDEKLEME
+Canlıya geçmeden önce:
+dosya yedeği
+veritabanı yedeği
+alınacaktır.
+Düzenli veritabanı yedekleme sistemi değerlendirilecektir.
+________________________________________
+37. CONFIG GÜVENLİĞİ
+Database:
+host
+username
+password
+database
+bilgileri merkezi config sisteminde tutulacaktır.
+GitHub'a:
+DB şifresi
+SMTP şifresi
+API anahtarları
+gönderilmeyecektir.
+.gitignore hazırlanacaktır.
+________________________________________
+38. HATA YÖNETİMİ
+Production sistemde PHP/SQL hata mesajları ziyaretçiye gösterilmeyecektir.
+Hatalar log dosyasına yazılacaktır.
+Özel:
+404
+500
+sayfaları hazırlanacaktır.
+________________________________________
+39. PRO-SER ÜRÜNLERİNİN AKTARILMASI
+pro-ser.com üzerindeki bize ait ürünler analiz edilecektir.
+Ürünlerden:
+•	ürün adı
+•	kod
+•	açıklama
+•	görsel
+•	teknik bilgi
+•	test standardı
+•	PDF
+gibi bilgiler çıkarılacaktır.
+Eski HTML kodları yeni sisteme taşınmayacaktır.
+İçerikler temiz şekilde yeni veritabanına aktarılacaktır.
+________________________________________
+40. CANLIYA ALMADAN ÖNCE TESTLER
+Kontrol edilecekler:
+Admin login
+Logout
+Şifre değiştirme
+Şifre sıfırlama
+Ürün ekleme
+Ürün düzenleme
+Ürün silme
+Kategori sistemi
+Standart sistemi
+Görsel yükleme
+PDF yükleme
+Teklif formu
+İletişim formu
+SMTP
+WhatsApp
+Arama
+Filtreleme
+Mobil görünüm
+Tablet görünüm
+404
+301 redirect
+SSL
+Sitemap
+robots.txt
+SEO
+Schema
+SQL Injection
+XSS
+CSRF
+Yetkisiz admin erişimi
+________________________________________
+41. GOOGLE SERVİSLERİ
+Canlı yayından sonra:
+Google Search Console
+Google Analytics
+entegrasyonu yapılacaktır.
+Sitemap:
+Search Console'a gönderilecektir.
+________________________________________
+42. GELİŞTİRME SIRASI
+FAZ 1
+Mevcut sistem analizi
+FAZ 2
+Site haritası
+FAZ 3
+Veritabanı tasarımı
+FAZ 4
+Proje mimarisi
+FAZ 5
+Admin giriş sistemi
+FAZ 6
+Admin dashboard
+FAZ 7
+Kategori sistemi
+FAZ 8
+Ürün sistemi
+FAZ 9
+Standart sistemi
+FAZ 10
+Dosya / medya sistemi
+FAZ 11
+Ana site frontend
+FAZ 12
+Ürün kataloğu
+FAZ 13
+Ürün detay
+FAZ 14
+Arama
+FAZ 15
+Filtreleme
+FAZ 16
+Standarta göre cihaz bulma
+FAZ 17
+Teklif sistemi
+FAZ 18
+İletişim
+FAZ 19
+Blog
+FAZ 20
+SEO
+FAZ 21
+TR/EN altyapısı
+FAZ 22
+Güvenlik
+FAZ 23
+Performans
+FAZ 24
+Responsive test
+FAZ 25
+Ürün verilerinin aktarılması
+FAZ 26
+Staging testi
+FAZ 27
+SEO / 301 kontrolü
+FAZ 28
+Production yayını
+________________________________________
+43. HER FAZ İÇİN ÇALIŞMA KURALI
+Her geliştirme aşamasında önce mevcut kod incelenmelidir.
+Rastgele dosya değişikliği yapılmamalıdır.
+Her görev için:
+AMAÇ
+MEVCUT DURUM
+YAPILACAKLAR
+ETKİLENECEK DOSYALAR
+VERİTABANI DEĞİŞİKLİĞİ
+RİSKLER
+TEST YÖNTEMİ
+TAMAMLANMA KRİTERİ
+raporlanmalıdır.
+________________________________________
+44. GITHUB VE VERSİYONLAMA
+Projede Git kullanılacaktır.
+Önerilen branch yapısı:
+main
+develop
+feature/*
+Canlı sistem doğrudan geliştirme branch'inden güncellenmemelidir.
+Stabil sürüm main branch üzerinden yayınlanmalıdır.
+Versiyon etiketleri kullanılabilir.
+Örneğin:
+v1.0.0
+v1.1.0
+v1.2.0
+________________________________________
+45. PROJEDE ÖNCELİK SIRASI
+1.	Veri güvenliği
+2.	Admin güvenliği
+3.	Ürün yönetiminin kolaylığı
+4.	Profesyonel tasarım
+5.	SEO
+6.	Site performansı
+7.	Mobil uyumluluk
+8.	Kullanıcı deneyimi
+9.	Kod kalitesi
+10.	Gelecekte genişletilebilirlik
+________________________________________
+İLK GÖREV
+Henüz kod yazma.
+Önce:
+tekstiltestcihazlari.com
+pro-ser.com
+texlabinstruments.com
+ve mevcut proje dosyalarını incele.
+Sonrasında bana:
+1.	mevcut durum analizi
+2.	önerilen site haritası
+3.	veritabanı tasarımı
+4.	klasör mimarisi
+5.	admin modülleri
+6.	frontend modülleri
+7.	ürün yapısı
+8.	standart sistemi
+9.	güvenlik yaklaşımı
+10.	SEO yaklaşımı
+11.	eski siteden veri taşıma yaklaşımı
+12.	staging ve canlıya geçiş yaklaşımı
+hakkında rapor hazırla.
+Ardından geliştirmeyi:
+TASK-001
+TASK-002
+TASK-003
+...
+şeklinde sırala.
+Her TASK için:
+Amaç
+Yapılacak işlem
+Dosyalar
+Veritabanı değişikliği
+Test yöntemi
+Tamamlanma kriteri
+belirt.
+Kod değişikliğine ancak bu analiz tamamlandıktan sonra geç.
+
+
+
