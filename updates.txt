@@ -3,3 +3,4 @@
 28.09.2026-16.45.19 -> Yerel çalışma ortamı veritabanı gerektirmeyen file/sync ayarlarına alındı. Doğrulama: http://127.0.0.1:8000/ HTTP 200 ve Laravel başlığı döndü.
 28.09.2026-16.53.11 -> TASK-002 Türkçe site haritası ve 13 temel URL rotası tanımlandı. Doğrulama: rota listesi ve 7 örnek yerel URL HTTP 200 döndü.
 28.09.2026-17.00.53 -> TASK-003 MySQL/MariaDB için admin, katalog, standart, medya, talep ve içerik şeması migration olarak eklendi. Doğrulama: PHP sözdizimi başarılı; gerçek migration, yerel SQLite sürücüsü ve MySQL bağlantısı olmadığı için ertelendi.
+28.09.2026-17.34.02 -> Durum: cPanel'de proserco_tekstiltest veritabanı ve proserco_tekstiladmin kullanıcısı oluşturuldu, kullanıcı veritabanına atandı. Sonraki aşama: hostingdeki .env dosyasına MySQL bağlantı bilgilerini güvenli biçimde girip migration çalıştırma planını doğrulamak.
