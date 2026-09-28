@@ -1,0 +1,1 @@
+﻿28.09.2026-15.09.19 -> Git deposu başlatıldı; private GitHub origin bağlandı; main ve develop dalları yayınlandı. Doğrulama: uzak depo push işlemi başarılı.
