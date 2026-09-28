@@ -1,1 +1,2 @@
 ﻿28.09.2026-15.09.19 -> Git deposu başlatıldı; private GitHub origin bağlandı; main ve develop dalları yayınlandı. Doğrulama: uzak depo push işlemi başarılı.
+28.09.2026-16.25.54 -> TASK-001 Laravel 12 uygulama iskeleti kuruldu; .env ve vendor Git dışında doğrulandı. Doğrulama: php artisan test ile 2 test başarılı.
