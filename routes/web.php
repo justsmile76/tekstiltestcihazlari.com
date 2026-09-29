@@ -1,5 +1,10 @@
 <?php
 
+use App\Http\Controllers\Admin\AuthController;
+use App\Http\Controllers\Admin\CategoryController;
+use App\Models\Admin;
+use Illuminate\Http\Request;
+use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Route;
 
 Route::view('/', 'welcome')->name('home');
@@ -26,4 +31,20 @@ Route::view('/blog/{post}', 'welcome')
 Route::view('/iletisim', 'welcome')->name('contact');
 Route::view('/teklif-al', 'welcome')->name('quote.create');
 
-Route::view('/admin', 'welcome')->name('admin.login');
+Route::get('/admin', [AuthController::class, 'create'])->name('admin.login');
+Route::post('/admin/login', [AuthController::class, 'store'])->name('admin.login.store');
+Route::post('/admin/logout', [AuthController::class, 'destroy'])->name('admin.logout');
+Route::get('/admin/panel', function (Request $request) {
+    $admin = Admin::whereKey($request->session()->get('admin_id'))->where('is_active', true)->first();
+    abort_unless($admin, 403);
+    $stats = [
+        'products' => DB::table('products')->count(),
+        'categories' => DB::table('categories')->count(),
+        'standards' => DB::table('standards')->count(),
+        'quotes' => DB::table('quotes')->count(),
+        'messages' => DB::table('contact_messages')->count(),
+    ];
+
+    return view('admin.dashboard', compact('admin', 'stats'));
+})->name('admin.dashboard');
+Route::middleware('admin.auth')->prefix('admin/categories')->name('admin.categories.')->group(function () { Route::get('/', [CategoryController::class, 'index'])->name('index'); Route::get('/create', [CategoryController::class, 'create'])->name('create'); Route::post('/', [CategoryController::class, 'store'])->name('store'); });

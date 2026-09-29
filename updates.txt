@@ -4,3 +4,9 @@
 28.09.2026-16.53.11 -> TASK-002 Türkçe site haritası ve 13 temel URL rotası tanımlandı. Doğrulama: rota listesi ve 7 örnek yerel URL HTTP 200 döndü.
 28.09.2026-17.00.53 -> TASK-003 MySQL/MariaDB için admin, katalog, standart, medya, talep ve içerik şeması migration olarak eklendi. Doğrulama: PHP sözdizimi başarılı; gerçek migration, yerel SQLite sürücüsü ve MySQL bağlantısı olmadığı için ertelendi.
 28.09.2026-17.34.02 -> Durum: cPanel'de proserco_tekstiltest veritabanı ve proserco_tekstiladmin kullanıcısı oluşturuldu, kullanıcı veritabanına atandı. Sonraki aşama: hostingdeki .env dosyasına MySQL bağlantı bilgilerini güvenli biçimde girip migration çalıştırma planını doğrulamak.
+29.09.2026-11.01.53 -> SSH'siz cPanel dağıtımı için public/index.php, web kökünün kardeşindeki tekstiltestcihazlari-app Laravel klasörünü kullanacak şekilde güncellendi. Doğrulama: PHP sözdizimi kontrolü bekleniyor.
+29.09.2026-12.00.48 -> Eski MySQL/MariaDB 1000 bayt indeks sınırı için Laravel varsayılan string indeks uzunluğu 191 olarak ayarlandı. Doğrulama: PHP sözdizimi kontrolü bekleniyor.
+29.09.2026-12.15.00 -> TASK-004 yönetici giriş, oturum, çıkış ve rate limit altyapısı eklendi; ilk yönetici parolası henüz oluşturulmadı. Doğrulama: PHP ve rota kontrolü bekleniyor.
+29.09.2026-12.20.00 -> TASK-005 admin dashboard özet sayaçları ve temel yönetim modülü menüsü eklendi. Doğrulama: rota ve PHP kontrolü bekleniyor.
+29.09.2026-12.25.00 -> İlk yönetici hesabını yalnızca sunucu .env parolasıyla oluşturacak tek kullanımlık InitialAdminSeeder eklendi. Doğrulama: PHP sözdizimi kontrolü bekleniyor.
+29.09.2026-12.35.00 -> TASK-006 kategori listeleme ve ekleme altyapısı, admin erişim middleware’i ile eklendi. Doğrulama: PHP sözdizimi ve 3 kategori admin rotası başarılı.

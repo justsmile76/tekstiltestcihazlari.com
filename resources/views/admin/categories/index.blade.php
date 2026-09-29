@@ -1,0 +1,2 @@
+<h1>Kategoriler</h1><p><a href="{{ route('admin.categories.create') }}">Yeni kategori</a> | <a href="{{ route('admin.dashboard') }}">Panele dön</a></p>@if(session('status'))<p>{{ session('status') }}</p>@endif
+<table><thead><tr><th>Ad</th><th>Slug</th><th>Sıra</th><th>Durum</th></tr></thead><tbody>@forelse($categories as $category)<tr><td>{{ $category->name_tr }}</td><td>{{ $category->slug }}</td><td>{{ $category->sort_order }}</td><td>{{ $category->is_active ? 'Aktif' : 'Pasif' }}</td></tr>@empty<tr><td colspan="4">Henüz kategori yok.</td></tr>@endforelse</tbody></table>
