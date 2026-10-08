@@ -2,14 +2,15 @@
 
 use App\Http\Controllers\Admin\AuthController;
 use App\Http\Controllers\Admin\CategoryController;
+use App\Http\Controllers\ProductCategoryController;
 use App\Models\Admin;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Route;
 
-Route::view('/', 'welcome')->name('home');
+Route::view('/', 'home')->name('home');
 
-Route::view('/urunler', 'welcome')->name('products.index');
+Route::get('/urunler', [ProductCategoryController::class, 'index'])->name('products.index');
 Route::view('/urunler/{category}', 'welcome')
     ->where('category', '[a-z0-9-]+')
     ->name('products.category');

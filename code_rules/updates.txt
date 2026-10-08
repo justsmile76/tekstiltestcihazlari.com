@@ -1,0 +1,1 @@
+﻿15.09.2026-09.08.30 -> Tüm projelerde yapılan gerçek değişikliklerin proje kökündeki updates.txt dosyasına eklenmesi kuralı eklendi. Kayıt biçimi ve mevcut dosyaya ekleme davranışı doğrulandı.
