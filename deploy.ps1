@@ -30,6 +30,10 @@ function Is-Excluded([string]$Path) {
     if (-not $allowed) { return $true }
     return $Path -match '^bootstrap/cache/' -or $Path -match '^public/(hot|storage)(/|$)'
 }
+function Is-CopyFile([string]$Path) {
+    $name = [System.IO.Path]::GetFileNameWithoutExtension($Path)
+    return $name -match '(?i)(\s-\sCopy(?:\s-?\s*\d+)?|\s-\s\d+|\s\(\d+\))$'
+}
 function Read-State {
     if (-not (Test-Path -LiteralPath $StatePath)) { return @{} }
     $saved = Get-Content -LiteralPath $StatePath -Raw -Encoding UTF8 | ConvertFrom-Json
@@ -59,9 +63,17 @@ function Upload-File([System.IO.FileInfo]$File, [string]$RemotePath, [hashtable]
     try { $source.CopyTo($target) } finally { $source.Dispose(); $target.Dispose() }
     $response = $request.GetResponse(); $response.Close()
 }
+function Remove-RemoteFile([string]$RemotePath, [hashtable]$Config) {
+    if ($RemotePath -match '(^|/)\.\.(/|$)' -or $RemotePath.StartsWith('/')) { throw "Unsafe remote path: $RemotePath" }
+    $base = 'ftp://{0}:{1}' -f $Config.DEPLOY_HOST, $Config.DEPLOY_PORT
+    $escapedParts = $RemotePath -split '/' | ForEach-Object { [Uri]::EscapeDataString($_) }
+    $uri = $base + '/' + ($escapedParts -join '/')
+    $request = New-FtpRequest $uri ([System.Net.WebRequestMethods+Ftp]::DeleteFile) $Config
+    $response = $request.GetResponse(); $response.Close()
+}
 
 $config = Get-Config
-$oldState = Read-State; $newState = @{}; $changed = @()
+$oldState = Read-State; $newState = @{}; $changed = @(); $removed = @()
 Get-ChildItem -LiteralPath $ProjectRoot -Recurse -File | ForEach-Object {
     $relative = Get-RelativePath $_
     if (Is-Excluded $relative) { return }
@@ -69,10 +81,17 @@ Get-ChildItem -LiteralPath $ProjectRoot -Recurse -File | ForEach-Object {
     $newState[$relative] = $hash
     if ($oldState[$relative] -ne $hash) { $changed += [pscustomobject]@{ File = $_; Relative = $relative; Remote = Get-RemotePath $relative } }
 }
-if (-not $changed.Count) { Write-Host 'No deployable file has changed.'; exit 0 }
+foreach ($relative in $oldState.Keys) {
+    if ($newState.ContainsKey($relative) -or (Is-Excluded $relative) -or -not (Is-CopyFile $relative)) { continue }
+    $removed += [pscustomobject]@{ Relative = $relative; Remote = Get-RemotePath $relative }
+}
+if (-not $changed.Count -and -not $removed.Count) { Write-Host 'No deployable file has changed.'; exit 0 }
 Write-Host "Changed file count: $($changed.Count)"
 if (-not $Quiet) { $changed | ForEach-Object { Write-Host " - $($_.Relative) -> $($_.Remote)" } }
-if (-not $Deploy) { Write-Host 'Dry run complete. Use .\deploy.ps1 -Deploy to upload.'; exit 0 }
+Write-Host "Removed file count: $($removed.Count)"
+if (-not $Quiet) { $removed | ForEach-Object { Write-Host " - $($_.Relative) -> $($_.Remote)" } }
+if (-not $Deploy) { Write-Host 'Dry run complete. Use .\deploy.ps1 -Deploy to synchronize.'; exit 0 }
 foreach ($item in $changed) { Upload-File $item.File $item.Remote $config; if (-not $Quiet) { Write-Host "Uploaded: $($item.Remote)" } }
+foreach ($item in $removed) { Remove-RemoteFile $item.Remote $config; if (-not $Quiet) { Write-Host "Removed: $($item.Remote)" } }
 $newState | ConvertTo-Json | Set-Content -LiteralPath $StatePath -Encoding UTF8
-Write-Host "Deployment complete: $($changed.Count) files."
+Write-Host "Deployment complete: $($changed.Count) uploaded, $($removed.Count) removed."

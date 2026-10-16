@@ -3,18 +3,21 @@
 use App\Http\Controllers\Admin\AuthController;
 use App\Http\Controllers\Admin\CategoryController;
 use App\Http\Controllers\ProductCategoryController;
+use App\Http\Controllers\InquiryController;
+use App\Http\Controllers\SitemapController;
 use App\Models\Admin;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Route;
 
 Route::view('/', 'home')->name('home');
+Route::get('/sitemap.xml', SitemapController::class)->name('sitemap');
 
 Route::get('/urunler', [ProductCategoryController::class, 'index'])->name('products.index');
-Route::view('/urunler/{category}', 'welcome')
+Route::get('/urunler/{category}', [ProductCategoryController::class, 'show'])
     ->where('category', '[a-z0-9-]+')
     ->name('products.category');
-Route::view('/urun/{product}', 'welcome')
+Route::get('/urun/{product}', [ProductCategoryController::class, 'product'])
     ->where('product', '[a-z0-9-]+')
     ->name('products.show');
 
@@ -23,14 +26,16 @@ Route::view('/standart/{standard}', 'welcome')
     ->where('standard', '[a-z0-9-]+')
     ->name('standards.show');
 
-Route::view('/hakkimizda', 'welcome')->name('about');
+Route::view('/hakkimizda', 'about')->name('about');
 Route::view('/hizmetler', 'welcome')->name('services');
 Route::view('/blog', 'welcome')->name('blog.index');
 Route::view('/blog/{post}', 'welcome')
     ->where('post', '[a-z0-9-]+')
     ->name('blog.show');
-Route::view('/iletisim', 'welcome')->name('contact');
-Route::view('/teklif-al', 'welcome')->name('quote.create');
+Route::get('/iletisim', [InquiryController::class, 'contact'])->name('contact');
+Route::post('/iletisim', [InquiryController::class, 'storeContact'])->middleware('throttle:5,10')->name('contact.store');
+Route::get('/teklif-al', [InquiryController::class, 'quote'])->name('quote.create');
+Route::post('/teklif-al', [InquiryController::class, 'storeQuote'])->middleware('throttle:5,10')->name('quote.store');
 
 Route::get('/admin', [AuthController::class, 'create'])->name('admin.login');
 Route::post('/admin/login', [AuthController::class, 'store'])->name('admin.login.store');

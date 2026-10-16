@@ -1,0 +1,26 @@
+TEKSTILTESTCIHAZLARI.COM - PROJE HEDEFLERI
+
+Ana hedef
+- Mevcut Laravel iskeleti üzerinde, tekstil test cihazlarını tanıtan modern, hızlı, mobil uyumlu ve yönetilebilir bir web sitesi oluşturmak.
+
+Tasarım ve yapı referansı
+- https://www.texlabinstruments.com/ sitesinin genel kullanıcı deneyimi, sayfa hiyerarşisi ve çağdaş sunum yaklaşımından esinlenilecek.
+- Sonuç site TexLab ile birebir aynı olmayacak; marka kimliği, görsel düzeni, bileşenleri ve kodu özgün biçimde oluşturulacak.
+
+İçerik kaynakları
+- https://pro-ser.com/index.htm içindeki PRO-SER ürün kategorileri, ürün adları, teknik açıklamalar ve firma içerikleri kullanılacak.
+- PRO-SER ve TexLab sitelerindeki uygun metin ve görsellerden, kullanım hakkı bulunan içeriklerle faydalanılabilecek. Kaynak sitelerin marka kimliği, tasarımı veya kaynak kodu kopyalanmayacak.
+
+Planlanan site bölümleri
+- Ana sayfa: marka mesajı, öne çıkan kategoriler, güven unsurları ve teklif çağrıları.
+- Ürün kataloğu: kategori, ürün listesi ve ürün detay sayfaları.
+- Standartlar: ISO, ASTM, AATCC, EN vb. standarda göre ürün erişimi.
+- Sektörler, üretim/kalite yaklaşımı, hakkımızda ve iletişim sayfaları.
+- Teklif/bilgi talep formu ve görünür iletişim kanalları.
+- Türkçe öncelikli, sonrasında aynı yapıda İngilizce sayfalar.
+- Yönetim panelinden kategori, ürün, standart, görsel ve talep yönetimi.
+
+Çalışma yöntemi
+- Aşamalı ilerlenir: önce ana sayfa taslağı, sonra kullanıcı onayı ve test; ardından katalog, ürün detayları, filtreler, formlar ve yönetim paneli.
+- Her aşamada yerelde somut sonuç gösterilir, gerekli testler yapılır ve kısa durum özeti paylaşılır.
+- Kullanıcı onayı olmadan sonraki aşamaya geçilmez.

@@ -115,4 +115,6 @@ return [
         'name' => env('MAIL_FROM_NAME', env('APP_NAME', 'Laravel')),
     ],
 
+    'quote_to' => env('MAIL_QUOTE_TO', 'admin@tekstiltestcihazlari.com'),
+
 ];
